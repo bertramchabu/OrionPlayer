@@ -65,6 +65,9 @@ dependencies:
   
   # Image Handling
   cached_network_image: ^3.4.1
+
+  # JSON Serialization
+  json_annotation: ^4.9.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -75,7 +78,6 @@ dev_dependencies:
   
   # Build Runner for Code Generation
   build_runner: ^2.4.12
-  json_annotation: ^4.9.0
   json_serializable: ^6.8.0
   
   # Testing
